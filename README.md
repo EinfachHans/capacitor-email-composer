@@ -27,6 +27,8 @@ This Plugin is used to open a native E-Mail Composer within your Capacitor App.
 
 ## Install
 
+Plugin 9.x requires Capacitor 9, iOS 16 or later, and Android API 26 or later. For Capacitor 8, use plugin 8.x.
+
 ```bash
 npm install capacitor-email-composer
 npx cap sync
